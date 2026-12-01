@@ -18,5 +18,11 @@ for linha in arquivo:
 
 print(f"Total de falhas = {len(falhas)}")
 print(*usr_falha)
-for usr, falhas in sorted(num_falha_usr.items(), key=lambda item: item[1], reverse=True):
-    print(f"{usr} => {falhas}")
+
+for usr, falhas in num_falha_usr.items():
+    if falhas > 10:
+        print(f"{usr} => {falhas}")
+
+
+#for usr, falhas in sorted(num_falha_usr.items(), key=lambda item: item[1], reverse=True):
+#    print(f"{usr} => {falhas}")
